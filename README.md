@@ -157,12 +157,3 @@ metrics/     precision/recall, prevented loss, FP cost, trade-off sweep, report
 app/         Streamlit dashboard
 tests/       determinism, detection, SQL/pandas parity
 ```
-
-## 11. v2 (out of scope)
-
-- ML scoring on graph features (shared devices, subnets, payment instruments) with calibrated
-  probabilities, replacing hand thresholds.
-- Settlement-level exposure to measure betting-side abuse properly.
-- A market and selection field, so opposite positions are measured instead of proxied.
-- Capacity-aware thresholds, since a review team can only handle so many cases.
-- A feedback loop: analyst decisions relabel the data and retune the thresholds.
